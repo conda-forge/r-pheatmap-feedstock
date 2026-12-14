@@ -3,7 +3,7 @@
 
 package:
   name: r-pheatmap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4ac34d4c5f787624f45cc98a97b8c28295c57eb635d1523554252c5a583142f7
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
